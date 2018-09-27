@@ -4,3 +4,13 @@ Welcome to the -spark- wiki!
 3.下载完成之后解压到某一个目录下，目录路径不要有空格
 4.配置环境变量，把spark文件下bin和sbin文件设置到环境变量path中
 5.启动命令控制台，运行spark-shell即可（如果使用Python使用pyspark-前提必须安装python环境）
+简单的应用，测试环境是否调试成功
+1.启动命令控制台（window+R 输入cmd）
+2.输入spark-shell
+简单小程序-windows版本
+// 创建一个RDD lines
+var lines = sc.textFile("D:\\spark\\README.md")
+// 统计lines的字符数
+lines.count()
+// 显示lines第一行
+lines.first()
