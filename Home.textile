@@ -1,0 +1,3 @@
+Welcome to the -spark- wiki!
+1.首先访问https:\\spark.apach.org\downloads.html
+2.直接点击Download Spark: spark-2.3.1-bin-hadoop2.7.tgz（选择相应的版本即可）
