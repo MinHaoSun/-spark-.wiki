@@ -14,3 +14,5 @@ var lines = sc.textFile("D:\\spark\\README.md")
 lines.count()
 // 显示lines第一行
 lines.first()
+初级阶段参考spark官文文档快速入门指南即可：
+http://spark.apache.org/docs/latest/quick-start.html
