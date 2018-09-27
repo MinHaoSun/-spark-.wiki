@@ -1,3 +1,6 @@
 Welcome to the -spark- wiki!
 1.首先访问https:\\spark.apach.org\downloads.html
 2.直接点击Download Spark: spark-2.3.1-bin-hadoop2.7.tgz（选择相应的版本即可）
+3.下载完成之后解压到某一个目录下，目录路径不要有空格
+4.配置环境变量，把spark文件下bin和sbin文件设置到环境变量path中
+5.启动命令控制台，运行spark-shell即可（如果使用Python使用pyspark-前提必须安装python环境）
